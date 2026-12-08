@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulação de empréstimo | Fintech</title>
+
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="fundo">
+
+  <!-- Topo -->
+  <header class="p-4 md:p-6">
+    <div class="flex items-center gap-3">
+      <div class="avatar flex h-14 w-14 items-center justify-center rounded-full text-2xl text-white" aria-hidden="true">U</div>
+      <span>Usuário_1</span>
+    </div>
+    <h1 class="mt-4 text-center text-3xl md:text-4xl">Simulação de empréstimo</h1>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="mx-auto max-w-6xl p-4 md:p-6">
+
+    <form action="#">
+
+      <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+
+        <!-- Valor do empréstimo -->
+        <section class="caixa p-6">
+          <h2 class="mb-6 text-2xl md:text-3xl">Valor de empréstimo desejado</h2>
+          <label for="valor" class="sr-only">Valor do empréstimo em reais</label>
+          <div class="flex items-end gap-1">
+            <span class="text-2xl font-bold" aria-hidden="true">R$</span>
+            <input type="number" id="valor" name="valor" value="50000" min="1000" step="100" inputmode="decimal" class="campo w-full text-4xl font-bold">
+          </div>
+        </section>
+
+        <!-- Renda mensal -->
+        <section class="caixa p-6">
+          <h2 class="mb-6 text-2xl md:text-3xl">Renda mensal</h2>
+          <label for="renda" class="sr-only">Renda mensal em reais</label>
+          <div class="flex items-end gap-1">
+            <span class="text-2xl font-bold" aria-hidden="true">R$</span>
+            <input type="number" id="renda" name="renda" value="1200" min="0" step="50" inputmode="decimal" class="campo w-full text-4xl font-bold">
+            <span class="text-sm">/mês</span>
+          </div>
+        </section>
+
+        <!-- Parcelas -->
+        <section class="caixa p-6">
+          <h2 id="titulo-parcelas" class="mb-6 text-2xl md:text-3xl">Quantidade de parcelas</h2>
+
+          <div role="radiogroup" aria-labelledby="titulo-parcelas">
+          <div class="mb-3">
+            <input type="radio" name="parcelas" id="p12" value="12">
+            <label for="p12" class="ml-2 text-lg">12x</label>
+          </div>
+          <div class="mb-3">
+            <input type="radio" name="parcelas" id="p24" value="24" checked>
+            <label for="p24" class="ml-2 text-lg">24x</label>
+          </div>
+          <div class="mb-3">
+            <input type="radio" name="parcelas" id="p36" value="36">
+            <label for="p36" class="ml-2 text-lg">36x</label>
+          </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Salvar e confirmar -->
+      <div class="mt-8 flex flex-col items-center gap-4">
+        <div>
+          <input type="checkbox" id="salvar" name="salvar" checked>
+          <label for="salvar" class="ml-2 italic">Salvar informações</label>
+        </div>
+        <button type="submit" class="botao rounded-lg px-6 py-2 text-white">Confirma</button>
+      </div>
+
+    </form>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="flex flex-col items-center justify-between gap-2 p-4 md:flex-row md:p-6">
+    <a href="#" class="link">Não é a sua conta?</a>
+    <a href="#" class="link">Saiba mais</a>
+  </footer>
+
+</body>
+</html>
